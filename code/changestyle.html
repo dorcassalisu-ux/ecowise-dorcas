@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title> Javascript change style</title>
+	<script>
+		function changeStyle () {
+			let doc = document.getElementById("myDiv");
+			doc.style.border = "solid";
+			doc.style.borderColor = "red";
+		}
+	</script>
+</head>
+<body>
+	<div id="myDiv">
+		<p> This is the paragraph inside the div </p>
+	</div>
+	<button type="button" onclick="changeStyle()">click here</button>
+</body>
+</html>
