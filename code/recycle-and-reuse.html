@@ -64,7 +64,7 @@
 					<div class="card-body text-center">
 					<img src="../Design/images_DS3.jpg" alt="brown food and garden waste bin" class="rounded-circle" width="80" height="80">
 					<h5 class="card-title">Food and garden</h5>
-					<p class="card-text">Sorting food and garden waste into a brown bin allows it to be recycled into nutrient-rich compost or renewable biogas rather than rotting in a landfill.</p>
+					<p class="card-text">Sorting food and garden waste into a brown bin allows it to be recycled into nutrient-rich compost or renewable biogas rather than rotting in a landfill and causing air pollution.</p>
 					<a href="#" class="btn btn-warning">Learn more</a>
 					</div>
 				</div>
@@ -84,7 +84,7 @@
 					<div class="card-body text-center">
 					<img src="../Design/images_DS.jpg" alt="black and blue glass bin" class="rounded-circle" width="80" height="80">
 					<h5 class="card-title">Glass bin</h5>
-					<p class="card-text">A glass bin is a specialized receptacle designated exclusively for recycling clean, green, or brown glass bottles and food jars. </p>								
+					<p class="card-text">A glass bin is a specialized receptacle bin designated exclusively for recycling clean, clear, green, or brown glass bottles and food jars. </p>								
 					<a href="#" class="btn btn-warning">Learn more</a>
 					</div>
 				</div>
@@ -98,8 +98,82 @@
 		</div>
 		<div id="result">
 		</div>
-		
+		<script>
+			// 1. Store each bin category as an object inside an array
+			const wasteGuide = [
+			{
+			bin: "Dry recyclables (green)",
+			badgeColor: "success",
+			items: ["pizza box", "plastic bottle", "cardboard box", "newspaper", "tin can", "aluminium can", "yoghurt pot", "milk carton", "paper"],
+			tip: "Ensure all containers are clean, dry, and rinsed free of food residue so they don't contaminate other paper or cardboard. Keep items loose in the bin rather than tied inside a plastic bag, and flatten cardboard boxes to save space. (Note: If a pizza box is heavily soaked in grease or cheese, tear off the greasy parts for general waste).",
+			},
+			{
+			bin: "Food and garden (brown)",
+			badgeColor: "warning",
+			items: ["banana peel", "apple core", "vegetable scraps", "tea bag", "coffee grounds", "eggshells", "grass cuttings", "leaves"],
+			tip: "Include raw or cooked food scraps, plate scrapings, and light garden trimmings like leaves and grass cuttings. Keep all plastic packaging, glass, and metals out, as this waste is turned into compost. If you use a caddy liner, make sure it is certified compostable.",
+			},
+			{
+			bin: "General waste (black)",
+			badgeColor: "dark",
+			items: ["crisp packet", "nappy", "broken plate", "cling film", "used tissue", "chewing gum", "dirty takeaway tub", "pet waste"],
+			tip: "This bin is strictly for non-recyclable, contaminated, or hygiene items that cannot be processed in other bins. Everything placed here goes to landfill or energy-from-waste incineration, so always double-check if an item can be cleaned and recycled first.",
+			},
+			{
+			bin: "Glass bank",
+			badgeColor: "info",
+			items: ["jar", "glass bottle", "jam jar", "wine bottle", "sauce jar", "perfume bottle"],
+			tip: "Empty and rinse out any leftover liquids or food, and remove all metal or plastic lids and corks (lids can usually go into your dry recycling). Never put glass into your household bins—take it to a local bottle bank and sort it by colour (clear, green, or brown) where required.",
+			}
+			];
+			// 2. Connect JavaScript to your HTML elements using their IDs
+			const itemInput = document.getElementById("itemInput");
+			const searchBtn = document.getElementById("searchBtn");
+			const resultDiv = document.getElementById("result");
 			
+			// 3. Create the search function
+			function checkWasteItem() {
+			// Clean up the user's text: remove extra spaces and make lowercase
+			const query = itemInput.value.trim().toLowerCase();
+
+			if (query === "") {
+			resultDiv.innerHTML = `<div class="alert alert-warning">Please type an item first (e.g., pizza box or jar).</div>`;
+			return;
+			}
+
+			// Look through each bin category to see if its items list matches the search
+			const match = wasteGuide.find(category =>
+			category.items.some(item => item.includes(query) || query.includes(item))
+			);
+			
+			// 4. Display the result on the page
+			if (match) {
+			resultDiv.innerHTML = `
+				<div class="card border-${match.badgeColor} mt-3">
+					<div class="card-body">
+						<h5 class="card-title">Bin: <span class="badge bg-${match.badgeColor}">${match.bin}</span></h5>
+						<p class="card-text mb-0"><strong>Disposal Advice:</strong> ${match.tip}</p>
+					</div>
+				</div>
+      `		;
+			}
+			else {
+			resultDiv.innerHTML = `
+			<div class="alert alert-secondary mt-3">
+				Sorry, "<strong>${itemInput.value}</strong>" is not in our list yet. Try searching another item like "tin can" or "jam jar".
+			</div>
+      `		;
+			}
+			}
+			// 5. Run the function when the button is clicked OR when Enter is pressed
+			searchBtn.addEventListener("click", checkWasteItem);
+
+			itemInput.addEventListener("keydown", function(event) {
+			if (event.key === "Enter") {
+			checkWasteItem();
+			}
+			});
+		</script>
 
 	</div>
 	<div class="container py-5">
