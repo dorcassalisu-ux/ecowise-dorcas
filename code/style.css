@@ -1,0 +1,60 @@
+/*  Thin Forest Green frame around the viewport */
+body {
+	background-color: #245C48;
+	color: #1F2922;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	padding: 12px;
+}
+
+.page-wrapper {
+	background-color: #F4F8F2;
+	width: 100%; 
+	border-radius: 16px;
+	padding: 10px 0; 
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Headings in Forest Green */
+h1, h2, h5 {
+	color: #245C48 ;
+	font-weight: 700;
+}
+
+.card-title {
+	color: #245C48 ;
+	font-weight: 700;
+}
+
+/* Resize the Large Recycling Symbol  */
+.hero-symbol {
+	max-width: 240px;
+	height: auto;
+}
+
+/* Amber Buttons */
+.btn-warning {
+	background-color: #D39A2C;
+	border-color: #D39A2C;
+	color: #1F2922;
+	font-weight: 600;
+}
+
+.btn-warning:hover {
+	background-color: #B88320;
+	border-color: #B88320;
+	color: #FFFFFF;
+}
+
+/*  Cards & Footer inside the Cream Sheet */
+.card {
+	background-color: #FFFFFF;
+	border: 1px solid #D5E2DA;
+	border-radius: 12px;
+}
+
+footer .container {
+	background-color: #FFFFFF;
+	border-color: #245C48 !important;
+	color: #245C48;
+}
