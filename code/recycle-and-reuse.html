@@ -10,12 +10,13 @@
 		
 	</head>
 	<body>
+	<div class="page-wrapper">
 	<nav class="navbar navbar-expand-lg bg-body-tertiary">
-  <div class="container-fluid">
-     <a class="navbar-brand" href="#">EcoWise</a>
-	<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
+		<div class="container-fluid">
+			<a class="navbar-brand" href="#">EcoWise</a>
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+			<span class="navbar-toggler-icon"></span>
+			</button>
     <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
       <ul class="navbar-nav me-auto mb-2 mb-lg-0">
         <li class="nav-item">
@@ -33,14 +34,14 @@
       </ul>
      
     </div>
-  </div>
-</nav>
+	</div>
+	</nav>
 	<div class="container py-5">
 		<div class="row align-items-center">
 			<div class="col-md-6">
 				<h1> Recycling and reuse </h1>
-				<p> Reusing and recycling help protect the environment, save energy, and preserve natural resources. </p>
-				<a class="btn btn-warning" href="#"> Check what goes where</a>
+				<p> Reusing and recycling help protect the environment, save energy, and preserve natural resources. Sorting everyday household waste into the right bins prevents pollution, reduces landfill overflow, and gives valuable materials a second life. Use our quick item checker below to find out exactly where your waste belongs. </p>
+				<button type="button" class="btn btn-warning" id="goToSearchBtn">Check what goes where</button>
 			</div>
 			<div class="col-md-6">
 			<img src="../Design/images_DS5.png" class="img-fluid d-block ms-auto" alt="recycling image symbol">
@@ -55,7 +56,7 @@
 					<img src="../Design/images_DS2.jpg" alt="green recyclable bin" class="rounded-circle" width="80" height="80">
 					<h5 class="card-title">Dry recyclables</h5>
 					<p class="card-text">Dry recyclables are clean, non-food-soiled household items—such as paper, cans, and plastic containers,that can be collected and processed for reuse.</p>
-					<a href="#" class="btn btn-warning">Learn more</a>
+					<button type="button" class="btn btn-warning learn-more-btn" data-bin="dry">Learn more</button>
 					</div>
 				</div>
 			</div>
@@ -65,7 +66,7 @@
 					<img src="../Design/images_DS3.jpg" alt="brown food and garden waste bin" class="rounded-circle" width="80" height="80">
 					<h5 class="card-title">Food and garden</h5>
 					<p class="card-text">Sorting food and garden waste into a brown bin allows it to be recycled into nutrient-rich compost or renewable biogas rather than rotting in a landfill and causing air pollution.</p>
-					<a href="#" class="btn btn-warning">Learn more</a>
+					<button type="button" class="btn btn-warning learn-more-btn" data-bin="food">Learn more</button>
 					</div>
 				</div>
 			</div>
@@ -75,7 +76,7 @@
 					<img src="../Design/images_DS4.jpg" alt="black general waste bin" class="rounded-circle" width="80" height="80">
 					<h5 class="card-title">General waste</h5>
 					<p class="card-text">General waste or black bin waste, refers to everyday items that cannot be recycled or composted and are typically sent to landfills or incineration.</p>
-					<a href="#" class="btn btn-warning">Learn more</a>
+					<button type="button" class="btn btn-warning learn-more-btn" data-bin="general">Learn more</button>
 					</div>
 				</div>
 			</div>
@@ -84,11 +85,14 @@
 					<div class="card-body text-center">
 					<img src="../Design/images_DS.jpg" alt="black and blue glass bin" class="rounded-circle" width="80" height="80">
 					<h5 class="card-title">Glass bin</h5>
-					<p class="card-text">A glass bin is a specialized receptacle bin designated exclusively for recycling clean, clear, green, or brown glass bottles and food jars. </p>								
-					<a href="#" class="btn btn-warning">Learn more</a>
+					<p class="card-text">A glass bin is a specialized receptacle designated exclusively for recycling clean, clear, green, or brown glass bottles and food jars so they can be melted down and reused endlessly. </p>								
+					<button type="button" class="btn btn-warning learn-more-btn" data-bin="glass">Learn more</button>
 					</div>
 				</div>
 			</div>
+		</div>
+		<div id="binDetailsBox" class="mt-4">
+		
 		</div>
 	</div>
 	<div class="container py-5">
@@ -179,11 +183,11 @@
 	<div class="container py-5">
 		<h2> Reuse and repair ideas </h2>
 		<div class="d-flex flex-wrap gap-2" role="group" aria-label="Basic example">
-			<button type="button" class="btn btn-warning" data-filter="all">All</button>
-			<button type="button" class="btn btn-warning" data-filter="clothes">Clothes</button>
-			<button type="button" class="btn btn-warning" data-filter="electronics">Electronics</button>
-			<button type="button" class="btn btn-warning" data-filter="furniture">Furniture</button>
-			<button type="button" class="btn btn-warning" data-filter="jars">Jars</button>
+			<button type="button" class="btn btn-warning" onclick="filterItems('all')">All</button>
+			<button type="button" class="btn btn-warning" onclick="filterItems('clothes')">Clothes</button>
+			<button type="button" class="btn btn-warning" onclick="filterItems('electronics')">Electronics</button>
+			<button type="button" class="btn btn-warning" onclick="filterItems('furniture')">Furniture</button>
+			<button type="button" class="btn btn-warning" onclick="filterItems('jars')">Jars</button>
 		</div>
 		<div class="row g-4 mt-3">
 		<div class="col-12 col-md-6 col-lg-3" data-category="clothes">
@@ -229,54 +233,125 @@
 	<div class="container py-5">
 		<h2> Common mistakes </h2>
 		<div class="accordion" id="accordionExample">
-  <div class="accordion-item">
-    <h2 class="accordion-header">
-      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-       Rinse your containers
-      </button>
-    </h2>
-    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
-      <div class="accordion-body">
-       Food residue left inside jars, tubs, and tins can contaminate an entire batch of recycling and attract pests. You do not need to scrub items until they are spotless, nor do you need to use hot soapy water. Simply give containers a quick rinse with cold water,or use leftover washing-up watera nd let them drain dry before placing them loosely in your recycling bin.
-      </div>
-    </div>
-  </div>
-  <div class="accordion-item">
-    <h2 class="accordion-header">
-      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-       Greasy pizza boxes
-      </button>
-    </h2>
-    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
-      <div class="accordion-body">
-        While clean cardboard is great for recycling, grease and melted cheese soak into the paper fibres and ruin the recycling process. If a pizza box is heavily stained with oil or food scraps, it should go into your food waste (brown) bin or general waste bin instead. However, if the lid of the box is completely clean and dry, you can tear it off and recycle that half normally.
-      </div>
-    </div>
-  </div>
-  <div class="accordion-item">
-    <h2 class="accordion-header">
-      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-        Bagging your recycling
-      </button>
-    </h2>
-    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
-      <div class="accordion-body">
-		Putting your recyclables inside plastic bin bags or carrier bags makes it impossible for sorting machinery and staff to see what is inside. As a result, bagged items are often rejected and sent straight to landfill or incineration. Always place your clean, dry recyclables loose in the bin, and make sure plastic wraps or soft plastics are emptied out rather than stuffed inside each other.
+			<div class="accordion-item">
+				<h2 class="accordion-header">
+				<button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+				Rinse your containers
+				</button>
+				</h2>
+			<div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+				<div class="accordion-body">
+				Food residue left inside jars, tubs, and tins can contaminate an entire batch of recycling and attract pests. You do not need to scrub items until they are spotless, nor do you need to use hot soapy water. Simply give containers a quick rinse with cold water,or use leftover washing-up watera nd let them drain dry before placing them loosely in your recycling bin.
+				</div>
+			</div>
+			</div>
+		<div class="accordion-item">
+			<h2 class="accordion-header">
+			<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+			Greasy pizza boxes
+			</button>
+			</h2>
+			<div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+			<div class="accordion-body">
+			While clean cardboard is great for recycling, grease and melted cheese soak into the paper fibres and ruin the recycling process. If a pizza box is heavily stained with oil or food scraps, it should go into your food waste (brown) bin or general waste bin instead. However, if the lid of the box is completely clean and dry, you can tear it off and recycle that half normally.
+			</div>
+			</div>
+		</div>
+		<div class="accordion-item">
+			<h2 class="accordion-header">
+			<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+			Bagging your recycling
+			</button>
+			</h2>
+			<div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+			<div class="accordion-body">
+			Putting your recyclables inside plastic bin bags or carrier bags makes it impossible for sorting machinery and staff to see what is inside. As a result, bagged items are often rejected and sent straight to landfill or incineration. Always place your clean, dry recyclables loose in the bin, and make sure plastic wraps or soft plastics are emptied out rather than stuffed inside each other.
        
-      </div>
-    </div>
-  </div>
+			</div>
+			</div>
+		</div>
 		</div>
 	</div>
 	<footer class="py-4 text-center">
 		<div class="container border rounded p-3">
 			<div class="d-flex justify-content-between">
-				<p>  Home | Food waste | Recycling & reuse | Eco quiz  </p> 
-				<p> Page by Dorcas </p>
+				<p class="mb-0">  Home | Food waste | Recycling & reuse | Eco quiz  </p> 
+				<p class="mb-0"> &copy; 2026 Page by Dorcas </p>
 			</div>
 		</div>
 	</footer>
-	
+	</div>
 	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+	
+	<script>
+		// Disable automatic scroll restoration and force the page to start at the top on refresh
+		if ('scrollRestoration' in history) {
+		history.scrollRestoration = 'manual';
+		}
+		window.scrollTo(0, 0);
+		//"Check what goes where" smooth scroll button
+		const goToSearchBtn = document.getElementById("goToSearchBtn");
+
+		goToSearchBtn.addEventListener("click", function() {
+		const searchBox = document.getElementById("itemInput");
+		searchBox.scrollIntoView({ behavior: "smooth" });
+		searchBox.focus();
+		});
+	</script>
+	<script>
+		// "Learn more" DOM Manipulation (What happens after collection)
+		const binAfterCollection = {
+		dry: {
+		title: "What happens to Dry Recyclables after collection?",
+		text: "Your green bin waste is taken to a Materials Recovery Facility (MRF), where conveyor belts, magnets, and optical scanners sort paper, cardboard, metals, and plastics. The sorted materials are baled and sent to factories to be pulped or melted down into new packaging, newspapers, and cans.",
+		color: "alert-success"
+		},
+		food: {
+		title: "What happens to Food and Garden Waste after collection?",
+		text: "Brown bin waste is sent to an industrial composting facility or an anaerobic digestion plant. Microorganisms break down the organic matter to produce nutrient-rich compost for agriculture and landscaping, while capturing biogas that can be used to generate renewable electricity.",
+		color: "alert-warning"
+		},
+		general: {
+		title: "What happens to General Waste after collection?",
+		text: "Black bin waste cannot be sorted for recycling, so it is transported to a Waste-to-Energy incinerator or a licensed landfill. At modern energy recovery facilities, the waste is burned under strict emission controls to produce steam that generates electricity for the power grid.",
+		color: "alert-secondary"
+		},
+		glass: {
+		title: "What happens to Glass after collection?",
+		text: "Collected glass is taken to a processing plant where it is crushed into small pieces called cullet and separated by colour. The cullet is melted in a furnace and moulded into brand-new bottles and jars—a process that uses much less energy than making glass from raw sand.",
+		color: "alert-info"
+		}
+		};
+
+		const learnMoreBtns = document.querySelectorAll(".learn-more-btn");
+		const binDetailsBox = document.getElementById("binDetailsBox");
+
+		learnMoreBtns.forEach(button => {
+		button.addEventListener("click", function() {
+		const binType = this.getAttribute("data-bin");
+		const info = binAfterCollection[binType];
+
+		binDetailsBox.innerHTML = `
+		<div class="alert ${info.color} alert-dismissible fade show" role="alert">
+        <h5 class="alert-heading">${info.title}</h5>
+        <p class="mb-0">${info.text}</p>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+		</div>
+		`;
+		});
+		});
+		
+		function filterItems(category) {
+			let cards = document.querySelectorAll("[data-category]");
+
+			for (let i = 0; i < cards.length; i++) {
+				if (category === "all" || cards[i].getAttribute("data-category") === category) {
+					cards[i].style.display = "block";
+				} else {
+					cards[i].style.display = "none";
+				}
+			}
+		}
+	</script>
 	</body>
 </html>
