@@ -34,59 +34,62 @@
       </ul>
      
     </div>
-	</div>
+		</div>
 	</nav>
-	<div class="container py-5">
-		<div class="row align-items-center">
+	
+	<div class="container-fluid py-5 ps-5 pe-3">
+		<div class="row align-items-center justify-content-between">
 			<div class="col-md-6">
 				<h1> Recycling and reuse </h1>
 				<p> Reusing and recycling help protect the environment, save energy, and preserve natural resources. Sorting everyday household waste into the right bins prevents pollution, reduces landfill overflow, and gives valuable materials a second life. Use our quick item checker below to find out exactly where your waste belongs. </p>
 				<button type="button" class="btn btn-warning" id="goToSearchBtn">Check what goes where</button>
 			</div>
-			<div class="col-md-6">
-			<img src="../Design/images_DS5.png" class="img-fluid d-block ms-auto" alt="recycling image symbol">
+			<div class="col-md-5 text-end">
+			<img src="../Design/GIF_DS.gif" class="hero-symbol" alt="Animated recycling symbol">
 			</div>
 		</div>
 	</div>
 	<div class="container py-5">
 		<div class="row g-4">
 			<div class="col-12 col-md-6 col-lg-3">
-				<div class="card h-100">
-					<div class="card-body text-center">
-					<img src="../Design/images_DS2.jpg" alt="green recyclable bin" class="rounded-circle" width="80" height="80">
+				<div class="card h-100 text-center">
+					<div class="card-body d-flex flex-column">
+					<img src="../Design/images_DS2.jpg" alt="green recyclable bin" class="mx-auto mb-3 rounded-circle object-fit-cover" width="80" height="80">
 					<h5 class="card-title">Dry recyclables</h5>
 					<p class="card-text">Dry recyclables are clean, non-food-soiled household items—such as paper, cans, and plastic containers,that can be collected and processed for reuse.</p>
-					<button type="button" class="btn btn-warning learn-more-btn" data-bin="dry">Learn more</button>
+					<button type="button" class="btn btn-warning mt-auto align-self-center learn-more-btn" data-bin="dry">Learn more</button>
 					</div>
 				</div>
 			</div>
 				<div class="col-12 col-md-6 col-lg-3">
-				<div class="card h-100">
-					<div class="card-body text-center">
-					<img src="../Design/images_DS3.jpg" alt="brown food and garden waste bin" class="rounded-circle" width="80" height="80">
+				<div class="card h-100 text-center">
+					<div class="card-body d-flex flex-column">
+					<img src="../Design/images_DS3.jpg" alt="brown food and garden waste bin" class="mx-auto mb-3 rounded-circle object-fit-cover"" width="80" height="80">
 					<h5 class="card-title">Food and garden</h5>
 					<p class="card-text">Sorting food and garden waste into a brown bin allows it to be recycled into nutrient-rich compost or renewable biogas rather than rotting in a landfill and causing air pollution.</p>
-					<button type="button" class="btn btn-warning learn-more-btn" data-bin="food">Learn more</button>
+					<button type="button" class="btn btn-warning mt-auto align-self-center learn-more-btn" data-bin="food">Learn more</button>
 					</div>
 				</div>
 			</div>
 			<div class="col-12 col-md-6 col-lg-3">
-				<div class="card h-100">
-					<div class="card-body text-center">
-					<img src="../Design/images_DS4.jpg" alt="black general waste bin" class="rounded-circle" width="80" height="80">
+				<div class="card h-100 text-center">
+					<div class="card-body d-flex flex-column">
+
+					<img src="../Design/images_DS4.jpg" alt="black general waste bin" class="mx-auto mb-3 rounded-circle object-fit-cover" width="80" height="80">
 					<h5 class="card-title">General waste</h5>
 					<p class="card-text">General waste or black bin waste, refers to everyday items that cannot be recycled or composted and are typically sent to landfills or incineration.</p>
-					<button type="button" class="btn btn-warning learn-more-btn" data-bin="general">Learn more</button>
+					<button type="button" class="btn btn-warning mt-auto align-self-center learn-more-btn" data-bin="general">Learn more</button>
 					</div>
 				</div>
 			</div>
 			<div class="col-12 col-md-6 col-lg-3">
-				<div class="card h-100">
-					<div class="card-body text-center">
-					<img src="../Design/images_DS.jpg" alt="black and blue glass bin" class="rounded-circle" width="80" height="80">
+				<div class="card h-100 text-center">
+					<div class="card-body d-flex flex-column">
+
+					<img src="../Design/images_DS.jpg" alt="black and blue glass bin" class="mx-auto mb-3 rounded-circle object-fit-cover" width="80" height="80">
 					<h5 class="card-title">Glass bin</h5>
 					<p class="card-text">A glass bin is a specialized receptacle designated exclusively for recycling clean, clear, green, or brown glass bottles and food jars so they can be melted down and reused endlessly. </p>								
-					<button type="button" class="btn btn-warning learn-more-btn" data-bin="glass">Learn more</button>
+					<button type="button" class="btn btn-warning mt-auto align-self-center learn-more-btn" data-bin="glass">Learn more</button>
 					</div>
 				</div>
 			</div>
@@ -182,20 +185,27 @@
 	</div>
 	<div class="container py-5">
 		<h2> Reuse and repair ideas </h2>
-		<div class="d-flex flex-wrap gap-2" role="group" aria-label="Basic example">
+	<div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+		<div class="d-flex flex-wrap gap-2" role="group">
 			<button type="button" class="btn btn-warning" onclick="filterItems('all')">All</button>
 			<button type="button" class="btn btn-warning" onclick="filterItems('clothes')">Clothes</button>
 			<button type="button" class="btn btn-warning" onclick="filterItems('electronics')">Electronics</button>
-			<button type="button" class="btn btn-warning" onclick="filterItems('furniture')">Furniture</button>
+			<button type="button" class="btn btn-warning" onclick="filterItems('furnitures')">Furnitures</button>
 			<button type="button" class="btn btn-warning" onclick="filterItems('jars')">Jars</button>
+			<button type="button" class="btn btn-warning" onclick="filterItems('books')">Books</button>
 		</div>
-		<div class="row g-4 mt-3">
+		<div class="d-flex gap-2">
+			<button type="button" class="btn btn-outline-success fw-bold" onclick="scrollIdeas(-1)" aria-label="Previous ideas">←</button>
+			<button type="button" class="btn btn-outline-success fw-bold" onclick="scrollIdeas(1)" aria-label="Next ideas">→</button>
+		</div>
+	</div>
+	<div class="row g-4 flex-nowrap overflow-hidden" id="ideasRow">
 		<div class="col-12 col-md-6 col-lg-3" data-category="clothes">
 			<div class="card h-100">
 				<img src="../Design/images_DS6.jpg" alt="fixing a cloth button" class="class-img-top object-fit-cover" height="200">
 				<div class="card-body">
 				<h5> Clothes </h5>
-				<p class="text"> You can donate, sell, or swap clean wearable clothes, while damaged or stained items can be repaired, dyed, or cut up into cleaning rags, craft scraps, and pillow stuffing.</p>
+				<p class="text"> Donate, sell, or swap clean wearable clothes, while damaged or stained items can be repaired, dyed, or cut up into cleaning rags, craft scraps, and pillow stuffing.</p>
 				</div>
 			</div>
 		
@@ -205,17 +215,17 @@
 				<img src="../Design/images_DS7.jpg" alt="fixing electronics" class="class-img-top object-fit-cover" height="200">
 				<div class="card-body">
 				<h5> Electronics </h5>
-				<p class="text"> You can donate, sell, or trade in working electronics, while broken or outdated devices can be repaired, repurposed for spare parts, or taken to a WEEE recycling centre.</p>
+				<p class="text"> Donate, sell, or trade in working electronics, while broken or outdated devices can be repaired, repurposed for spare parts, or taken to a WEEE recycling centre.</p>
 				</div>
 			</div>
 		
 		</div>
-		<div class="col-12 col-md-6 col-lg-3" data-category="furniture">
+		<div class="col-12 col-md-6 col-lg-3" data-category="furnitures">
 			<div class="card h-100">
 				<img src="../Design/images_DS8.jpg" alt="fixed couch" class="class-img-top object-fit-cover" height="200">
 				<div class="card-body">
-				<h5> Furniture </h5>
-				<p class="text"> You can donate, sell, or give away usable furniture, while damaged or worn pieces can be repaired, upcycled with fresh paint, or taken to a bulky waste recycling centre.</p>
+				<h5> Furnitures </h5>
+				<p class="text"> Donate, sell, or give away usable furniture, while damaged or worn pieces can be repaired, upcycled with fresh paint, or taken to a bulky waste recycling centre.</p>
 				</div>
 			</div>
 		</div>
@@ -224,11 +234,74 @@
 				<img src="../Design/images_Ds9.jpg" alt="reused jars" class="class-img-top object-fit-cover" height="200" >
 				<div class="card-body">
 				<h5> Jars </h5>
-				<p class="text"> You can wash and reuse empty glass jars to store pantry staples, while extra or mismatched ones can be decorated for DIY crafts, turned into planters, or placed in a glass bottle bin.</p>
+				<p class="text">Wash and reuse empty glass jars to store pantry staples, while extra or mismatched ones can be decorated for DIY crafts, turned into planters, or placed in a glass bottle bin.</p>
 				</div>
 			</div>
 		</div>
+		
+		<div class="col-12 col-md-6 col-lg-3" data-category="books">
+			<div class="card h-100">
+				<img src="../Design/book_donation_DS.jpg" alt="poster calling on donation" class="class-img-top object-fit-cover" height="200">
+				<div class="card-body">
+				<h5> Books </h5>
+				<p class="text"> Donate, swap, or sell readable books to local libraries, schools, and charity shops, while damaged or outdated copies can be repurposed for paper crafts or recycled with cardboard.</p>
+				</div>
+			</div>
+		
 		</div>
+		
+		<div class="col-12 col-md-6 col-lg-3" data-category="clothes">
+			<div class="card h-100">
+				<img src="../Design/fixing_DS.jpg" alt="fixing a cloth button" class="class-img-top object-fit-cover" height="200">
+				<div class="card-body">
+				<h5> Fix torn part </h5>
+				<p class="text">Mend ripped seams and small holes using simple hand-stitching, iron-on patches, or visible embroidery, while larger tears can be DIYed into cropped tops, patchwork pockets, or reusable fabric scraps.</p>
+				</div>
+			</div>
+		
+		</div>
+		
+		<div class="col-12 col-md-6 col-lg-3" data-category="electronics">
+			<div class="card h-100">
+				<img src="../Design/old_tablet_Ds.jpg" alt="repurposed tablet" class="class-img-top object-fit-cover" height="200">
+				<div class="card-body">
+				<h5> Repurpose your old devices </h5>
+				<p class="text">Turn working older smartphones or tablets into dedicated digital photo frames, kitchen recipe screens, or home security cameras simply by clearing unused apps and keeping them plugged into a stand, extending their lifespan and preventing unnecessary e-waste.</p>
+				</div>
+			</div>
+		</div>
+		
+		<div class="col-12 col-md-6 col-lg-3" data-category="furnitures">
+			<div class="card h-100">
+				<img src="../Design/wooden_drawers_DS.jpg" alt="repurposed drawer" class="class-img-top object-fit-cover" height="200">
+				<div class="card-body">
+				<h5> Repurpose wooden drawers </h5>
+				<p class="text"> Give sturdy wooden drawers from old or broken dressers a second life by attaching caster wheels to create under-bed storage boxes, mounting them on walls as floating display shelves, or filling them with soil and a liner to use as rustic garden planters.</p>
+				</div>
+			</div>
+		</div>
+		
+		<div class="col-12 col-md-6 col-lg-3" data-category="jars">
+			<div class="card h-100">
+				<img src="../Design/glass_DS.jpg" alt="glass planters" class="class-img-top object-fit-cover" height="200" >
+				<div class="card-body">
+				<h5> Glass planters </h5>
+				<p class="text">Transform clean, wide-mouth glass jars into indoor herb planters by layering pebbles at the bottom for drainage, or fill them with battery-operated fairy lights and tea candles to create cozy garden lanterns.</p>
+				</div>
+			</div>
+		</div>
+		<div class="col-12 col-md-6 col-lg-3" data-category="books">
+			<div class="card h-100">
+				<img src="../Design/books_craft_DS.jpg" alt="diy book craft" class="class-img-top object-fit-cover" height="200">
+				<div class="card-body">
+				<h5> Book craft </h5>
+				<p class="text"> Give torn, stained, or outdated books a creative second life by repurposing their pages into vintage gift wrap, folded origami ornaments, handmade bookmarks, or framed wall art..</p>
+				</div>
+			</div>
+		
+		</div>
+		
+	</div>
 	</div>
 	<div class="container py-5">
 		<h2> Common mistakes </h2>
@@ -239,7 +312,7 @@
 				Rinse your containers
 				</button>
 				</h2>
-			<div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+			<div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
 				<div class="accordion-body">
 				Food residue left inside jars, tubs, and tins can contaminate an entire batch of recycling and attract pests. You do not need to scrub items until they are spotless, nor do you need to use hot soapy water. Simply give containers a quick rinse with cold water,or use leftover washing-up watera nd let them drain dry before placing them loosely in your recycling bin.
 				</div>
@@ -270,7 +343,59 @@
 			</div>
 			</div>
 		</div>
+		<div class="accordion-item">
+				<h2 class="accordion-header">
+				<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+				Putting soft plastics and non-recyclables in the recycling bin
+				</button>
+				</h2>
+			<div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+				<div class="accordion-body">
+				 Putting dirty soft plastics or non-recyclables in the recycling bin spoils clean paper and cardboard, jams mechanical sorting equipment, increases processing costs, and contaminates the entire truckload, ultimately forcing waste facilities to reject the batch and send otherwise recyclable materials to a landfill or incinerator instead of turning them into new products.
+				</div>
+			</div>
 		</div>
+		
+		<div class="accordion-item">
+				<h2 class="accordion-header">
+				<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+				Throwing batteries, electronics, and chemicals in household bins
+				</button>
+				</h2>
+			<div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+				<div class="accordion-body">
+				  Throwing batteries, electronics, and chemicals into household bins creates severe fire and explosion risks when crushed inside bin lorries and sorting facilities, exposes sanitation workers to dangerous chemical burns and toxic fumes, and leaks hazardous heavy metals and pollutants into the soil, waterways, and groundwater, causing long-term harm to public health and the environment.
+				</div>
+			</div>
+		</div>
+		
+		<div class="accordion-item">
+				<h2 class="accordion-header">
+				<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+				Sending food waste to general waste
+				</button>
+				</h2>
+			<div id="collapseSix" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+				<div class="accordion-body">
+				  Sending food waste to general waste generates powerful methane emissions as it rots in landfills, creates toxic liquid runoff that pollutes nearby soil and waterways, wastes valuable organic nutrients that could be turned into compost or renewable biogas through the brown bin, and drives up household disposal costs due to heavier weight-based bin charges.
+				</div>
+			</div>
+		</div>
+		<div class="accordion-item">
+				<h2 class="accordion-header">
+				<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSeven" aria-expanded="false" aria-controls="collapseSeven">
+				Overfilling bins
+				</button>
+				</h2>
+			<div id="collapseSeven" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+				<div class="accordion-body">
+				 Overfilling a bin so the lid won't close flat creates safety, sanitation, and collection problems. Automated truck arms can easily spill loose rubbish into the street or crack overloaded bins, which often leads collectors to skip the pickup altogether. An open lid also lets rain in and attracts pests like rodents and birds, while stuffing extra waste inside can trigger overweight fees on your bill.
+				</div>
+			</div>
+		</div>
+		
+		</div>
+	</div>
 	</div>
 	<footer class="py-4 text-center">
 		<div class="container border rounded p-3">
@@ -334,7 +459,7 @@
 		binDetailsBox.innerHTML = `
 		<div class="alert ${info.color} alert-dismissible fade show" role="alert">
         <h5 class="alert-heading">${info.title}</h5>
-        <p class="mb-0">${info.text}</p>
+        <p class="mb-3">${info.text}</p>
         <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
 		</div>
 		`;
@@ -351,6 +476,16 @@
 					cards[i].style.display = "none";
 				}
 			}
+		}
+		
+		function scrollIdeas(direction) {
+			const row = document.getElementById('ideasRow');
+			const scrollAmount = row.clientWidth * 0.75; 
+			// Scrolls smoothly by ~3 cards at a time
+			row.scrollBy({
+			left: direction * scrollAmount,
+			behavior: 'smooth'
+			});
 		}
 	</script>
 	</body>
