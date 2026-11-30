@@ -1,3 +1,5 @@
+/* Dorcas */
+
 /*  Thin Forest Green frame around the viewport */
 body {
 	background-color: #F4F2E1 !important;
@@ -59,7 +61,7 @@ h1, h2, h5 {
   border-color: #D39A2C;
   color: #1F2922;
 }
-/*  Cards & Footer inside the Cream Sheet */
+/*  Cards & Footer inside a Cream Sheet */
 .card {
 	background-color: #FFFFFF;
 	border: 1px solid #D5E2DA;
@@ -72,7 +74,7 @@ footer .container {
 	color: #245C48;
 }
 
-/* artem */
+/* Artem */
 .site-header {
 	background-color: #245C48;
 	padding: 15px 40px;
@@ -88,10 +90,7 @@ footer .container {
 .nav-container {
 	margin-top: 16px;
 }
-body {
-	background-color:#FFFFFF;
-	overflow-x: hidden;
-}
+
 .nav-link {
 	background-color: #97BE8E;
 	color: #FFFFFF;
@@ -113,11 +112,11 @@ body {
 }
 .title {
 	font-weight: 700;
-	font-size: 2.2rem; //*1rem is 16px and 2.2rem equals to 35.2px*//
+	font-size: 2.2rem; /*1rem is 16px and 2.2rem equals to 35.2px*/
 	margin-bottom: 15px;
 }
 .text {
-	font-size: 1.05rem; //*1.05rem is 16.8px*//
+	font-size: 1.05rem; /*1.05rem is 16.8px*/
 	line-height: 1.6;
 	margin: 0;
 }
@@ -202,7 +201,7 @@ body {
 	color:black;
 }
 
-/* tengo */
+/* Tenhiz */
 /* Page background */
 .quiz-page {
     background-color: #F6FAF3;
@@ -325,3 +324,56 @@ body {
 	font-size: 22px;
 }
 
+/* Aye Thein  */
+/* Green headings */
+.food-heading {
+	color: #245C48;
+	font-weight: bold;
+}
+
+/* Rounded corners on the picture */
+.food-image {
+	border-radius: 20px;
+}
+
+/* Tip cards: pale green box with a green border */
+.food-card {
+	background-color: #ECF7DF;
+	border: 2px solid #97BE8E;
+	border-radius: 20px;
+	margin-bottom: 20px;
+}
+
+/* Card changes colour when the mouse is over it */
+.food-card:hover {
+	background-color: #D4EDC9;
+}
+
+/* Card titles in green */
+.food-card-title {
+	color: #245C48;
+	font-weight: bold;
+}
+
+/* Height of the progress bar */
+.food-progress {
+	height: 20px;
+}
+
+/* Message when all boxes are ticked */
+.food-message {
+	font-weight: bold;
+}
+/* Pledge form: pale green box like the cards */
+.food-form {
+	background-color: #ECF7DF;
+	border: 2px solid #97BE8E;
+	border-radius: 20px;
+	padding: 25px;
+}
+
+/* Green outline when the user clicks into an input box */
+.food-form .form-control:focus {
+	border-color: #245C48;
+	box-shadow: 0 0 0 3px #97BE8E;
+}
