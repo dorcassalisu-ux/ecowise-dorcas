@@ -1,17 +1,24 @@
 /*  Thin Forest Green frame around the viewport */
 body {
-	background-color: #245C48;
+	background-color: #F4F2E1 !important;
+	background-color: #245C48 !important;
 	color: #1F2922;
 	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 	padding: 12px;
 }
 
 .page-wrapper {
-	background-color: #F4F8F2;
+	background-color: #F3F1E1 !important;
 	width: 100%; 
 	border-radius: 16px;
 	padding: 10px 0; 
 	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.hero-symbol {
+	width: 75%;
+	max-width: 520px;
+	height: auto;
 }
 
 
@@ -26,11 +33,6 @@ h1, h2, h5 {
 	font-weight: 700;
 }
 
-/* Resize the Large Recycling Symbol  */
-.hero-symbol {
-	max-width: 240px;
-	height: auto;
-}
 
 /* Amber Buttons */
 .btn-warning {
@@ -46,6 +48,17 @@ h1, h2, h5 {
 	color: #FFFFFF;
 }
 
+.btn-outline-success {
+  color: #245C48;
+  border-color: #245C48;
+  background-color: #FFFFFF;
+}
+
+.btn-outline-success:hover {
+  background-color: #D39A2C;
+  border-color: #D39A2C;
+  color: #1F2922;
+}
 /*  Cards & Footer inside the Cream Sheet */
 .card {
 	background-color: #FFFFFF;
@@ -58,3 +71,257 @@ footer .container {
 	border-color: #245C48 !important;
 	color: #245C48;
 }
+
+/* artem */
+.site-header {
+	background-color: #245C48;
+	padding: 15px 40px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.logo-title {
+	color: #FFFFFF;
+	margin: 0;
+	font-size: 2rem;
+}
+.nav-container {
+	margin-top: 16px;
+}
+body {
+	background-color:#FFFFFF;
+	overflow-x: hidden;
+}
+.nav-link {
+	background-color: #97BE8E;
+	color: #FFFFFF;
+	border-radius: 10px;
+	margin-left: 12px; 
+	padding: 8px 18px;
+	font-weight: 600;
+}
+.nav-link:hover {
+	background-color: #82ab79;
+	color: #FFFFFF;
+}
+.introduction-box {
+	background-color: #97BE8E;
+	border-radius: 40px;
+	padding: 40px 50px; 
+	margin-top: 25px;
+	color: #FFFFFF;
+}
+.title {
+	font-weight: 700;
+	font-size: 2.2rem; //*1rem is 16px and 2.2rem equals to 35.2px*//
+	margin-bottom: 15px;
+}
+.text {
+	font-size: 1.05rem; //*1.05rem is 16.8px*//
+	line-height: 1.6;
+	margin: 0;
+}
+.image {
+	width: 100%;
+	max-width: 450px;
+	height: auto;
+	border-radius: 45px;
+	object-fit: cover;
+}
+.introduction-boxtwo {
+	background-color: #ECF7DF;
+	border-radius: 40px;
+	padding: 40px 50px; 
+	margin-top: 25px;
+	color: #FFFFFF;
+}
+.title-two {
+	color: black;
+	font-weight: 700;
+	font-size: 2.2rem;
+	margin-bottom: 15px;
+}
+.text-two {
+	color: black;
+	font-size: 1.05rem;
+	line-height: 1.6;
+	margin: 0;
+}
+.introduction-boxthree {
+	background-color: #ECF7DF;
+	border-radius: 40px;
+	padding: 40px 50px; 
+	margin-top: 25px;
+	color: #FFFFFF;
+}
+.title-three {
+	color: black;
+	font-weight: 700;
+	font-size: 2.2rem;
+	margin-bottom: 15px;
+}
+.text-three {
+	color: black;
+	font-size: 1.05rem;
+	line-height: 1.6;
+	margin: 0;
+}
+.introduction-boxfour {
+	background-color: #ECF7DF;
+	border-radius: 40px;
+	padding: 40px 50px; 
+	margin-top: 25px;
+	color: #FFFFFF;
+}
+.title-four {
+	color: black;
+	font-weight: 700;
+	font-size: 2.2rem;
+	margin-bottom: 15px;
+}
+.text-four {
+	color: black;
+	font-size: 1.05rem;
+	line-height: 1.6;
+	margin: 0;
+}
+.nav-linktwo {
+	background-color: #a7d19d;
+	color: #FFFFFF;
+	border-radius: 10px;
+	margin-top: 12px; 
+	padding: 8px 18px;
+	font-weight: 600;
+	text-decoration: none;
+}
+.nav-linktwo:hover {
+	background-color: #82ab79;
+	color: #FFFFFF;
+}
+.text-center {
+	color:black;
+}
+
+/* tengo */
+/* Page background */
+.quiz-page {
+    background-color: #F6FAF3;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation bar */
+.quiz-page .navbar {
+    background-color: #245C48 !important;
+    padding: 18px 30px;
+}
+
+.quiz-page .navbar-brand {
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.quiz-page .navbar .nav-link {
+    color: white;
+    padding: 10px 16px;
+    border-radius: 10px;
+    margin: 3px;
+}
+
+.quiz-page .navbar .nav-link:hover,
+.quiz-page .navbar .nav-link.active {
+    background-color: #97BE8E;
+    color: #173D2E;
+}
+
+/* Main title */
+.quiz-page main h1 {
+    color: #245C48;
+    font-weight: bold;
+}
+
+.quiz-page main > p {
+    color: #557365;
+    font-size: 18px;
+}
+
+/* Question and results cards */
+.quiz-page #quizSection,
+.quiz-page #resultsSection {
+    background-color: white;
+    border: 1px solid #D5E6D0 !important;
+    border-radius: 20px !important;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+}
+
+.quiz-page #questionText {
+    color: #245C48;
+    font-weight: bold;
+}
+
+/* Answer boxes */
+.quiz-page .form-check {
+    background-color: #F2F8ED;
+    border: 1px solid #D5E6D0 !important;
+    border-radius: 12px !important;
+    transition: 0.2s;
+}
+
+.quiz-page .form-check:hover {
+    background-color: #E3F2DD;
+    border-color: #97BE8E !important;
+}
+
+/* Selected answer */
+.quiz-page .form-check:has(.form-check-input:checked) {
+    background-color: #D8ECD0;
+    border-color: #245C48 !important;
+}
+
+.quiz-page .form-check-input:checked {
+    background-color: #245C48;
+    border-color: #245C48;
+}
+
+/* Buttons */
+.quiz-page .btn-success {
+    background-color: #245C48;
+    border-color: #245C48;
+    border-radius: 10px;
+    padding: 12px 28px;
+    font-weight: bold;
+}
+
+.quiz-page .btn-success:hover {
+    background-color: #347D60;
+    border-color: #347D60;
+}
+
+/* Final score */
+.quiz-page #finalScore {
+    color: #245C48;
+    font-size: 50px;
+}
+
+/* Footer */
+.quiz-page footer {
+    background-color: #ECF7DF;
+    color: #245C48;
+    margin-top: 40px;
+}
+
+/* Mobile devices */
+@media (max-width: 576px) {
+.quiz-page .navbar {
+    padding: 12px;
+}
+
+.quiz-page #quizSection,
+.quiz-page #resultsSection {
+	padding: 20px !important;
+}
+
+.quiz-page #questionText {
+	font-size: 22px;
+}
+
